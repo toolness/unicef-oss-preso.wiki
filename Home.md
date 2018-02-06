@@ -9,7 +9,7 @@
 ## Yuudee2
 
 * [Daokoudai UNICEF stories blog post](http://unicefstories.org/2017/12/07/beijingdaokoudai/)
-* [Yuudee1 iOS GitHub repository(https://github.com/xiaoyudi-China/xiaoyudi_iOS/) - Note that the README for this repository describes Yuudee2, but the source code is for Yuudee1, which is a completely different product.
+* [Yuudee1 iOS GitHub repository](https://github.com/xiaoyudi-China/xiaoyudi_iOS/) - Note that the README for this repository describes Yuudee2, but the source code is for Yuudee1, which is a completely different product.
 * [Yuudee1 Android GitHub repository](https://github.com/dodoinblue/Yuudee-Android)
 
 ## CBoard
